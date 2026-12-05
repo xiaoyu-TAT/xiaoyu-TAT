@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="44" viewBox="0 0 260 44" role="img" aria-label="Email Yu: JustOneYu@outlook.com">
+  <rect x=".5" y=".5" width="259" height="43" rx="8" fill="#101b12" stroke="#36573b"/>
+  <rect x="8" y="8" width="28" height="28" rx="5" fill="#263f2a"/>
+  <path d="M14 17h16v10H14zM14 18l8 6 8-6" fill="none" stroke="#a7ee94" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="47" y="26" fill="#baf3ac" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700">EMAIL</text>
+  <path d="M93 13v18" stroke="#36573b"/>
+  <text x="103" y="26" fill="#e5f2e4" font-family="system-ui, sans-serif" font-size="12.5">JustOneYu@outlook.com</text>
+  <path d="M242 24l5-5m-4 0h4v4" fill="none" stroke="#8db58d" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

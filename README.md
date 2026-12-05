@@ -1,3 +1,3 @@
-![Yu 的复古绿屏终端：像素岛屿与服务器，Systems · Security · Web](assets/profile-terminal.png)
+![Yu’s animated CRT terminal, featuring an eye and autumn leaves from his profile avatar](assets/yu-terminal-avatar.gif)
 
-[邮件](mailto:JustOneYu@outlook.com)
+[![Email Yu: JustOneYu@outlook.com](assets/contact-email.svg)](mailto:JustOneYu@outlook.com)
