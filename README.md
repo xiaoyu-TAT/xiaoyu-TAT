@@ -23,5 +23,3 @@
 ## 联系与其他
 
 [博客](https://www.cnblogs.com/Yu-OvO) · [邮件](mailto:JustOneYu@outlook.com)
-
-不写代码时，打《守望先锋》和 CS，也种星露谷。
