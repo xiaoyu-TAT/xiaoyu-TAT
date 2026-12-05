@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 288" role="img" aria-labelledby="title desc">
+  <title id="title">Yu / Systems, Security, Web</title>
+  <desc id="desc">A dark blue profile banner with a teal circuit diagram.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b2b"/><stop offset="1" stop-color="#0c121d"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#243347" stroke-width="1"/></pattern>
+    <clipPath id="clip"><rect width="1120" height="288" rx="23"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1120" height="288" fill="url(#bg)"/>
+    <path d="M665 0H1120V288H595Z" fill="url(#grid)" opacity=".65"/>
+    <path d="M838 75H954L1012 132V204L954 249H838L780 204V132Z" fill="none" stroke="#334c63" stroke-width="2"/>
+    <path d="M838 75V124L887 163H1012M780 204H838L887 163V117L954 75M887 163V212L838 249M887 212H954L1012 204" fill="none" stroke="#5eead4" stroke-opacity=".56" stroke-width="2"/>
+    <g fill="#99f6e4"><circle cx="838" cy="75" r="4"/><circle cx="887" cy="163" r="7"/><circle cx="954" cy="75" r="4"/><circle cx="1012" cy="163" r="4"/><circle cx="838" cy="249" r="4"/><circle cx="780" cy="204" r="4"/></g>
+    <path d="M62 65H89" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/>
+    <text x="106" y="70" fill="#9aadc3" font-family="ui-monospace, monospace" font-size="16" letter-spacing="3">XIAOYU-TAT / BUILD LOG</text>
+    <text x="59" y="171" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="87" font-weight="700">Hi, I’m Yu.</text>
+    <text x="64" y="229" fill="#99f6e4" font-family="system-ui, sans-serif" font-size="27" font-weight="500">Systems · Security · Web</text>
+  </g>
+  <rect x=".5" y=".5" width="1119" height="287" rx="22.5" fill="none" stroke="#34475d"/>
+</svg>
