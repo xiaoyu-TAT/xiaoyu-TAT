@@ -1,88 +1,27 @@
-🙌 Hi, I’m Yu （@xiaoyu-TAT）
+![Yu · Systems, Security, Web](assets/profile-header.svg)
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?duration=2500&pause=500&multiline=true&width=700&height=90&lines=Hello%2C+world!+I%E2%80%99m+Yu;A+developer+who+loves+%F0%9F%92%BB+systems%2C+%F0%9F%94%AE+security%2C+and+%F0%9F%8E%A8+design" alt="typing" />
-</p>
+我关注**操作系统、网络安全和 Web 开发**。一边在 macOS 上做 JOS 实验，一边设计一个能讲清权限、撤权和审计的文件工作台。
 
+## 正在做
 
-<p align="center">
-  <a href="https://github.com/xiaoyu-TAT"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" alt="GitHub"></a>
-  <img src="https://komarev.com/ghpvc/?username=xiaoyu-TAT&style=flat&label=Profile+Views" alt="views" />
-  <img src="https://img.shields.io/github/followers/xiaoyu-TAT?style=flat&label=Followers" alt="followers" />
-  <img src="https://img.shields.io/github/stars/xiaoyu-TAT?affiliations=OWNER%2CCOLLABORATOR&label=Profile%20Stars" alt="stars" />
-</p>
+**[密屿 · Miyu](https://github.com/xiaoyu-TAT/miyu-secure-files)**  
+基于 Spring Boot 的企业安全文件管理系统。重点是文件权限、加密传输和操作追溯。目前在打磨业务设计和原型，公开仓库已建，代码还未发布。
 
+## 其他项目
 
+| 项目 | 内容 |
+| --- | --- |
+| [MIT 6.828 on macOS](https://github.com/xiaoyu-TAT/MIT6.828-MacOS-) | 在 macOS 上完成 MIT 6.828 / JOS 实验，记录系统编程实践。 |
+| [Boran Audio Visualizer](https://github.com/xiaoyu-TAT/boran-audio-visualization) | 用 Three.js 把音频频谱和手势输入转成实时视觉。 |
 
-⸻
+## 常用工具
 
-🚀 About Me
-	•	🎯 方向：系统 / 虚拟化 / 安全 / Web ✨
-	•	🧰 目前常用：macOS (Apple Silicon) · VS Code · Docker · QEMU · LLVM/Clang · GCC
-	•	📚 正在折腾：MIT 6.828 · JOS · CTF 靶场（DVWA）
+**语言** · C、Java、Python  
+**系统实验** · macOS（Apple Silicon）、QEMU、LLVM/Clang  
+**开发** · Git、Docker、VS Code
 
-⸻
+## 联系与其他
 
-🧩 Tech Stack
+[博客](https://www.cnblogs.com/Yu-OvO) · [邮件](mailto:JustOneYu@outlook.com)
 
-Languages
-
-<p>
-  <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white" />
-  <img alt="Java" src="https://img.shields.io/badge/Java-007396?logo=java&logoColor=white" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
-</p>
-
-
-Platforms & Tools
-
-<p>
-  <img alt="macOS" src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" />
-  <img alt="QEMU" src="https://img.shields.io/badge/QEMU-FF6600?logo=qemu&logoColor=white" />
-  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" />
-</p>
-
-
-
-⸻
-
-📊 GitHub Stats
-
-<div align="center">
-<a href="https://github.com/xiaoyu-TAT">
-  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=xiaoyu-TAT&hide_border=true" alt="streak" />
-</a>
-</div>
-
-
-
-
-
-
-⸻
-
-🎮	About games  
-	•	🙏守望先锋老年玩家，不要花男谢谢🙏  
-	•	⚡️CSGO电击自由人，计数器目前三千多⚡️  
-	•	🙌星露谷糕首🙌  
-
-⸻
-
-📬 Contact
-	•	Email: JustOneYu@outlook.com
-	•	Blog: https://www.cnblogs.com/Yu-OvO
-	•	GitHub: https://github.com/xiaoyu-TAT
-
-
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/xiaoyu-TAT/xiaoyu-TAT/main/dist/snake.svg" alt="snake" />
-</p>
-
-
-⸻
-
-
-<p align="center">Made with ❤️ by Yu (xiaoyu-TAT)</p>
+不写代码时，打《守望先锋》和 CS，也种星露谷。
